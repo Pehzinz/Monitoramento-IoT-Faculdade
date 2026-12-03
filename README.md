@@ -9,7 +9,7 @@
 
 Projeto acadêmico da disciplina de Internet das Coisas (IoT), desenvolvido no contexto da Universidade Presbiteriana Mackenzie. O sistema apresenta um protótipo de monitoramento ambiental de duas salas de aula, integrando sensores virtuais, comunicação MQTT, processamento de dados, armazenamento histórico, dashboards e alertas automatizados.
 
-**[▶ Apresentação do projeto](https://youtu.be/jRlgJJYUdMA?si=wTcFC5iyEliEPmyD)** · **[📄 Artigo acadêmico](Documents/Artigo_Projeto.pdf)** · **[Sala 101](https://wokwi.com/projects/471993538215699457)** · **[Sala 202](https://wokwi.com/projects/471993598759438337)**
+**[▶ Apresentação do projeto](https://youtu.be/JiRBC1tsJjs)** · **[📄 Artigo acadêmico](Documents/Artigo_Projeto.pdf)** · **[Sala 101](https://wokwi.com/projects/471993538215699457)** · **[Sala 202](https://wokwi.com/projects/471993598759438337)**
 
 ## Índice
 
